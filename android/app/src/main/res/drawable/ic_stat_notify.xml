@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small white notification icon: a clock over an open book (the Smart Study logo).
+     Android tints it, so it must be plain white on a transparent background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- clock face (ring) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,1.5a6,6 0,1 1,0 12a6,6 0,1 1,0 -12zM12,3.3a4.2,4.2 0,1 0,0 8.4a4.2,4.2 0,1 0,0 -8.4z" />
+    <!-- clock hands -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.2,4.6h1.6v3.1l2.1,1.3l-0.8,1.4l-2.9,-1.8z" />
+    <!-- open book -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2,14.6c3.3,-0.9 6.6,-0.5 9.2,1.4v6.4c-2.6,-1.8 -5.9,-2.2 -9.2,-1.3z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M22,14.6c-3.3,-0.9 -6.6,-0.5 -9.2,1.4v6.4c2.6,-1.8 5.9,-2.2 9.2,-1.3z" />
+</vector>
